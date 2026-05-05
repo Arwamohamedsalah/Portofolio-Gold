@@ -60,7 +60,7 @@ export function ProjectCard({ project }: { project: Project }) {
         />
       </div>
 
-      <div className="relative flex items-start justify-between gap-6">
+      <div className="relative flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <div
             className="text-[11px] tracking-[0.28em] text-zinc-400"
@@ -92,7 +92,7 @@ export function ProjectCard({ project }: { project: Project }) {
           </div>
         </div>
 
-        <div className="relative shrink-0">
+        <div className="relative shrink-0 self-start sm:self-auto">
           {project.mock === "ios" ? (
             <div
               className="relative h-44 w-28 rounded-[22px] border"
@@ -112,7 +112,7 @@ export function ProjectCard({ project }: { project: Project }) {
             </div>
           ) : (
             <div
-              className="relative h-44 w-64 rounded-xl border"
+              className="relative h-44 w-full max-w-[18rem] rounded-xl border sm:w-64"
               style={{
                 borderColor: "rgba(212,175,55,0.22)",
                 background:
